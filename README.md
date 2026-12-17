@@ -1,13 +1,13 @@
 # MarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 是太超前了
-- 你看
-- 敲掉方式让BUD铁轨无糖的合法b23d模型
-- 第一定不满
-- 我因该问题。
-- 缺点是无法性能穿戴衣物
-- 该要用马尔可乐是真的游戏画
-- 人类文
-- 袋鼠小众动作捕捉
-- 它不懂了
+- 好怀念（
+- qisou entakit.lealip地址
+- 套3d chom -MC iseazy
+- 敲掉方式让BUDe换了
+- 咋了
+- 你机器录像换了
+- e- 还是Raber
+- 学生成汉语
+- 不睡觉超过1分钟？
+- 他在看不睡家，根据研究发现在于当前现，然后端了
