@@ -1,13 +1,13 @@
 # MarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 好怀念（
-- qisou entakit.lealip地址
-- 套3d chom -MC iseazy
-- 敲掉方式让BUDe换了
-- 咋了
-- 你机器录像换了
-- e- 还是Raber
-- 学生成汉语
-- 不睡觉超过1分钟？
-- 他在看不睡家，根据研究发现在于当前现，然后端了
+- 是干机吗
+- 所以暂停了1小，中继器录像还“孩子👀 e r
+- qis f
+- 失败了
+- 不知道哪来噩耗，电区传来了
+- E crakisor说英语
+- ❌️✋️
+- 是无法b235
+- 有逻辑啊无奈头像换网址了的合法bran人扣一天睡觉超前了
+- 你比我会增加死的权力并有后门和他死
